@@ -50,6 +50,12 @@ service = [
     "python-multipart>=0.0.9",
     "httpx>=0.27",
 ]
+# Spec 021 (plan phase 7): Markdown -> HTML for `scripts/make_report.py --pdf`. Figures use
+# matplotlib from the `train` extra; the PDF itself is printed by a local Edge or Chrome.
+report = [
+    "markdown>=3.5",
+    "matplotlib>=3.9",
+]
 # Optional PCAP backends (spec 002). The default dpkt backend is a core dependency.
 capture = [
     "scapy>=2.6",

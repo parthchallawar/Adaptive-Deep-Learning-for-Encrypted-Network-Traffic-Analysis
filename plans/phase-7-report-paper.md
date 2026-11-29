@@ -1,7 +1,7 @@
 # Plan: Phase 7 — remaining experiments, report and paper
 
 - **Spec:** `specs/021-report-and-paper.md`
-- **Status:** not-started. **Forward draft**, written 2026-11-17.
+- **Status:** **Parts B, C and D built 2026-11-29 (branch `phase7`); Part A not run** by owner decision (finish the report first). Forward draft written 2026-11-17.
 - **Starts when:** phase 4 closes (writing can begin then; phases 5 and 6 add sections).
 - **Roadmap:** [`ROADMAP.md`](ROADMAP.md).
 
@@ -98,3 +98,17 @@ Writing rules:
 ## Progress log
 
 - **2026-11-17.** Forward draft written. Not started.
+- **2026-11-29.** Owner decision: skip Part A and build B–D now. Re-checked against phases 4–6 first; the plan held.
+  - **Part A:** not run. Each experiment is recorded as "not run, because" in the report's Appendix B and in its limitations table (spec 021 requirement 5).
+  - **Part B:** `scripts/make_report_figures.py` draws all 17 figures from saved result files into `results/summaries/figures/`. It reads phase-3 numbers from `phase3_table.md` §3–4, latency from `efficiency.json`, and the rest from per-run JSON; no torch. `scripts/make_report.py` is the one command: `make_tables.py`, `make_phase{4,5}_tables.py`, the figures, `results/summaries/reproducibility.md` (24 trained runs with session, kernel, commit, config hash, torch, GPU), and with `--pdf` the three report documents printed to `results/report/*.pdf` by headless Edge (new `report` extra: `markdown`). The run regenerated every existing table byte-identically, apart from line endings. Tests: `tests/test_make_report.py`.
+    - The plan's table listed `plotstyle` functions for some figures. The report figures live in one script instead, because they read per-run files across phases. `plotstyle` stays the dashboard's and the evaluation reports' module.
+    - The system diagram is still owed: draw it in the report tool when the venue is chosen.
+  - **Part C:** `docs/report/report.md`, the full report: 13 sections and appendices for reproducibility, experiments not run, glossary and references. Every number was checked against the generated tables. `docs/report/paper-draft.md` is the paper draft cut from it (about 8 pages).
+    - Related work is the September 2026 survey of `docs/research-analysis.md`; **a fresh search for newer papers is still owed** (risk table).
+    - Reference author lists for preprints need checking against the sources.
+  - **Part D:** `docs/report/slides.md` (13 slides with speaker notes and a rehearsal checklist) and `docs/viva-notes.md` (likely questions with short answers).
+- **Success criteria at this point:**
+  1. met (`python scripts/make_report.py`);
+  2. **not met** (B5, B2 and the default-recipe row are one seed; Part A was not run);
+  3. met (the limitations section lists every failed or untested criterion of specs 007–013 and 016);
+  4. **open** (the owner's rehearsals; the checklist is at the end of `slides.md`).

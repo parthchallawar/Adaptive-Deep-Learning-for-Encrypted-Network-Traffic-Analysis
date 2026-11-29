@@ -18,7 +18,7 @@ AnytimeETC classifies encrypted network flows from packet sizes, directions and 
 | 4 Unknown, stopping, budget | 010, 009, 011 | done; three seeds; H3 AUROC bars met, early-rejection not met; H2 not met against P-ECHO / P-RL; H4 holds the budget | [phase-4](phase-4-unknown-stopping-budget.md), [results](../docs/results-phase-4.md) |
 | 5 Drift and efficiency | 012, 013, rest of 004 | done; decay measured, two label-free signals track it, streaming step misses 1 ms | [phase-5](phase-5-drift-efficiency.md), [results](../docs/results-phase-5.md) |
 | 6 Service, dashboard, demo | 018, 016, 017 | built 2026-11-18 (branch `phase6`); decisions equal the offline replay; ~300 packet events/s, not the 5,000 target; web UI instead of Streamlit (S10); owner's demo run-through open | [phase-6](phase-6-service-dashboard-demo.md), [demo](../docs/demo.md) |
-| **7 Report and paper** | (new spec 021) | **next** | [phase-7](phase-7-report-paper.md) |
+| **7 Report and paper** | (new spec 021) | **built, Part A not run** (2026-11-29, branch `phase7`) | [phase-7](phase-7-report-paper.md) |
 
 The plans for phases 5 to 7 were drafted ahead of time on 2026-11-17 at the owner's request. `specs/README.md` says to write a plan just before its phase; treat those three as starting drafts and re-check them against real results when each phase begins.
 
@@ -66,7 +66,7 @@ Each has a default so that work never stops to wait for a discussion.
 | DP-5b | start of phase 5 | Add D2 (QUIC) cross-protocol evaluation? | No. D2 is not exported; it costs a new export kernel run. List it as future work |
 | DP-6a | start of phase 6 | Which demo story? | Plain PCAP replay demo. Add the fraud-motivated demo (a mock payment API and scripted clients) only as a second scene if the first works; see `docs/future-work.md` FEP-1 |
 | DP-6b | start of phase 6 | Live capture on Windows (needs Npcap)? | No. PCAP upload and replay only; live capture stays deferred |
-| DP-7a | start of phase 7 | Three seeds for B5, B2 and the low-label pairs? | Yes for B5 and B2 (they appear in the main table); low-label pairs stay one seed and are labelled so |
+| DP-7a | start of phase 7 | Three seeds for B5, B2 and the low-label pairs? | Yes for B5 and B2 (they appear in the main table); low-label pairs stay one seed and are labelled so. **Decided 2026-11-29 by the owner: Part A not run; B5 and B2 stay one seed, labelled, and spec 021's three-seed criterion is recorded as not met** |
 | DP-7b | start of phase 7 | Reproduce 30pktTCNET and a CAPE-Net-style backbone as extra baselines? | 30pktTCNET only if its public weights load in under a day of work; CAPE-Net is represented by P-CAPE on our backbone, stated as such |
 
 ## What the paper claims under each outcome
