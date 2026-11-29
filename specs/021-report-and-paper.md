@@ -1,6 +1,6 @@
 # Spec 021: Report, Paper and Presentation
 
-- **Status:** draft
+- **Status:** **built 2026-11-29 except the owed experiments** (plan phase 7, branch `phase7`). Built: `scripts/make_report.py` (one command: every table, the 17 figures via `scripts/make_report_figures.py`, `results/summaries/reproducibility.md`, and with `--pdf` the PDFs), `docs/report/{report,paper-draft,slides}.md`, `docs/viva-notes.md`. Against the requirements: 1 met (prose numbers were checked against the generated tables in one pass); **2 not met** (B5, B2 and the default-recipe row are one seed, labelled); 3 met for the only pair with per-flow predictions (tuned SSL vs scratch); 4 met; 5 met as "not run, because" (report Appendix B: owner decision to finish the report first); 6 met (`reproducibility.md`; phase-3 kernel versions from the plan log). Open: owner's rehearsals, a fresh related-work search, the venue.
 - **Owner:** Parth Challawar
 - **Created:** 2026-11-17
 - **Build step:** after step 18 (writing may start once step 13 is done)

@@ -40,7 +40,7 @@ The order below is a verified topological sort of the `Depends on` line of every
 | 16 | [018](018-storage-and-database.md) Storage and database | **before 016**, which writes to it | built 2026-11-18 ([phase 6](../plans/phase-6-service-dashboard-demo.md), S4, S5) |
 | 17 | [016](016-inference-service-api.md) Inference service | puts the research online | built 2026-11-18 (phase 6; no live capture; throughput target missed, ~300 events/s) |
 | 18 | [017](017-dashboard.md) Dashboard | reads the service and the results | built 2026-11-18 as a web UI served by the service (phase 6, S10) |
-| 19 | [021](021-report-and-paper.md) Report, paper and presentation | the final artefact; writing may start after step 13 | not started; forward-draft plan ([phase 7](../plans/phase-7-report-paper.md)) |
+| 19 | [021](021-report-and-paper.md) Report, paper and presentation | the final artefact; writing may start after step 13 | report, paper draft, slides, viva notes and the one-command rebuild built 2026-11-29; the owed experiments (plan Part A) not run ([phase 7](../plans/phase-7-report-paper.md)) |
 
 ### Outside the order
 
